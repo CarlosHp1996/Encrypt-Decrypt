@@ -1,7 +1,8 @@
 # 🔐 Encrypt-Decrypt RSA
 
-![.NET](https://img.shields.io/badge/.NET-6.0-512BD4?style=flat-square&logo=dotnet)
-![Windows Fo## 🔧 Project Structure
+![.NET](https://img.shields.io/badge/.NET-6.0-512BD4?style=flat-square&logo=dotnet) <br>
+
+# 🔧 Project Structure
 
 ````
 Encrypt-Decrypt/
@@ -17,8 +18,7 @@ Encrypt-Decrypt/
 ├── 📄 .gitignore                # Git exclusions
 ├── 📄 .env                      # Environment variables (DO NOT commit)
 └── 📄 .env.example              # Configuration example
-```shields.io/badge/Windows%20Forms-Application-blue?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+````
 
 A Windows Forms application for data encryption and decryption using RSA algorithms with support for development and production environments.
 
@@ -51,7 +51,7 @@ Before using the application, you must configure the RSA keys:
 
    ```bash
    copy .env.example .env
-````
+
 
 2. **Configure your RSA keys** in the `.env` file:
 
@@ -115,7 +115,7 @@ dotnet run --project Encrypt-Decrypt
 
 > **✅ SAFE TO USE**: RSA keys are now loaded via environment variables
 >
-> **✅ PRODUCTION READY**: Following security best practices## 🗺️ Improvement Roadmap
+> **✅ PRODUCTION READY**: Following security best practices
 
 ### ✅ CRITICAL - IMPLEMENTED
 
